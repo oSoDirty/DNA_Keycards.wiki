@@ -1,6 +1,6 @@
 **Strongroom and Keycard Placements:**
 
-Config founc at 
+Options found at (DNA_Keycards/System/Main/KeyCard_Main_System_Config.json)
 
 You have the options of:
 
@@ -156,6 +156,36 @@ It's best to remove them while leaving the main body like so:
 Removing the main body for a tier will cause errors and a crash log.
 
 **Smol Crate Placement**
-These are a bit different.
+These are a bit different. They only spawn static, and there is only one array for placements.
+Options found at (DNA_Keycards/System/Other/SmolCrates_Config.json)
+
+        {
+            "dna_Tier": "Yellow",
+            "dna_Location": "13249.240234 4.267279 9916.133789",
+            "dna_Rotation": "0.0 0.0 0.0"
+        },
+        {
+            "dna_Tier": "Green",
+            "dna_Location": "13237.559570 6.460884 9922.253906",
+            "dna_Rotation": "0.0 0.0 0.0"
+        },
+        {
+            "dna_Tier": "Blue",
+            "dna_Location": "13241.906250 5.385430 9917.638672",
+            "dna_Rotation": "0.0 0.0 0.0"
+        },
+        {
+            "dna_Tier": "Purple",
+            "dna_Location": "13245.394531 4.683599 9916.873047",
+            "dna_Rotation": "0.0 0.0 0.0"
+        },
+        {
+            "dna_Tier": "Red",
+            "dna_Location": "13238.091797 6.161747 9918.354492",
+            "dna_Rotation": "0.0 0.0 0.0"
+        },
+
+must also set `"dna_SpawnSmolCrates":` to 1 or true to activate spawns.
+Just repeat as many placements as needed and just set which ever tier you'd like and it will spawn them.
 
 **Another note:** When using VPP to place objects, you need to check the box that says "filter by scope" or you will not find what you're looking for.
