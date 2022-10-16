@@ -6,7 +6,7 @@ You have the options of:
 
 **Completely ignoring the config and using whatever you would usually use to make map edits:**
 
-Just be warned that some of these methods have persistence checks and falsely flag some of our stuff as persistence, so this check will need to be disabled.
+Just be warned that some of these methods have persistence checks and falsely flag some of our stuff as persistent, so this check will need to be disabled.
 
 **Random Placement:**
 
