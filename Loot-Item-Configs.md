@@ -192,10 +192,10 @@ Example from Smol_Yellow_Config.json
 				"dna_Wrap": ""
 			}
 		],
-		"dna_SpawnLootSet1": 1, //Boot to spawn this loot set (Options repeated for next 3 loot sets.)
-		"dna_RandomizeLootSet1": 1, // bool to randomize chosen loot.
-		"dna_LootSet1Count": 3, // int to set how many items are chosen from array. Only works if random set to true.
-		"dna_LootSetY1": [ //Array of items to chose from. Make sure to separate by commas, and not comma after last entry. 
+		"dna_SpawnLootSet1": 1, //bool to spawn this loot set (Options repeated for next 3 loot sets.)
+		"dna_RandomizeLootSet1": 1, //bool to randomize chosen loot.
+		"dna_LootSet1Count": 3, //int to set how many items are chosen from array. Only works if random set to true.
+		"dna_LootSetY1": [  //array of items to chose from. Make sure to separate by commas, and not comma after last entry. 
 			"BloodTestKit",
 			"TetracyclineAntibiotics",
 			"BandageDressing",
