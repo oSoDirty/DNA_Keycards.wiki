@@ -1,1 +1,1 @@
-Welcome to the DNA_Keycards wiki!
+Home a way ya makit
