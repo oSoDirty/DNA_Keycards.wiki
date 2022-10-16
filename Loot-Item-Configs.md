@@ -70,6 +70,7 @@ Example below for yellow loot, can add additional loot to any category like show
 **Clothing:**
 
 Following options found in (DNA_Keycards\Loot\Clothing\KeyCard_Clothing_Config.json)
+
 Should be pretty self explanatory, just add multiples as shown, and set them to the desired tier.
 
         {
@@ -106,6 +107,7 @@ Should be pretty self explanatory, just add multiples as shown, and set them to 
 **Weapons:**
 
 Following options found in (DNA_Keycards\Loot\Weapons\KeyCard_Weapons_Config.json)
+
 Again, names should be pretty self explanatory. Just set tier and whether it's a sidearm or main.
 
         {
