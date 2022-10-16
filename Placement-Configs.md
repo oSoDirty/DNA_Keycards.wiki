@@ -1,5 +1,7 @@
 **Strongroom and Keycard Placements:**
 
+Config founc at 
+
 You have the options of:
 
 **Completely ignoring the config and using whatever you would usually use to make map edits.**
@@ -153,6 +155,7 @@ It's best to remove them while leaving the main body like so:
 
 Removing the main body for a tier will cause errors and a crash log.
 
-
+**Smol Crate Placement**
+These are a bit different.
 
 **Another note:** When using VPP to place objects, you need to check the box that says "filter by scope" or you will not find what you're looking for.
