@@ -158,7 +158,8 @@ It's best to remove them while leaving the main body like so:
 
 Removing the main body for a tier will cause errors and a crash log.
 
-**Smol Crate Placement**
+**Smol Crate Placement:**
+
 These are a bit different. They only spawn static, and there is only one array for placements.
 Options found at (DNA_Keycards/System/Other/SmolCrates_Config.json)
 
