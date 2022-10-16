@@ -1,6 +1,6 @@
 Options found at (DNA_Keycards/System/Other/ResetTimer_Config.json & DNA_Keycards/System/Other/SmolCrates_Config.json)
 
-Most options are found in the ResetTimer_Config.json. I am only going in detail for a few of these, as most are just repeated for a different types/tiers. All time is in whole minutes.
+Most options are found in the ResetTimer_Config.json. I am only going to explain a few of these, as most are just repeated for a different types/tiers. All time is in whole minutes. Distance is in meters.
 
 	{
 		"dna_UseResetTimer": 1,  //This is a bool (0 false, 1 true) to turn on the timer all together, If this off, it will not work at all. 
