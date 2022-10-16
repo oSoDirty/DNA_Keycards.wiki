@@ -15,7 +15,7 @@ Following options found in (DNA_Keycards/System/Mobs/KeyCard_Mob_System_Config.j
             "dna_MobType": "Animal_UrsusArctos" //These can be changed to another type of mob to replace the defaults. (does not need to be a bear, just can't be AI)
         }
 
-These are reserved for additional types of mods you want to consider a boss
+These are reserved for additional types of mods you want to consider a boss (Also can't be AI)
 
         {
             "dna_DefaultMob": "bossYellow",
