@@ -43,11 +43,11 @@ Most options are found in the ResetTimer_Config.json. I am only going in detail 
 
 The rest are found in SmolCrates_Config.json
 
-{
-    "dna_ResetSmolCrates": 0, //This will only work if the timer is activated in the previous file example. The rest is also the same.
-    "dna_TimeUntilYellowSmolCrateResets": 1,
-    "dna_TimeUntilGreenSmolCrateResets": 1,
-    "dna_TimeUntilBlueSmolCrateResets": 1,
-    "dna_TimeUntilPurpleSmolCrateResets": 1,
-    "dna_TimeUntilRedSmolCrateResets": 1
-}
+	{
+		"dna_ResetSmolCrates": 0, //This will only work if the timer is activated in the previous file example. The rest is also the same.
+		"dna_TimeUntilYellowSmolCrateResets": 1,
+		"dna_TimeUntilGreenSmolCrateResets": 1,
+		"dna_TimeUntilBlueSmolCrateResets": 1,
+		"dna_TimeUntilPurpleSmolCrateResets": 1,
+		"dna_TimeUntilRedSmolCrateResets": 1
+	}
