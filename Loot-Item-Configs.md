@@ -108,6 +108,8 @@ Should be pretty self explanatory, just add multiples as shown, and set them to 
 
 Following options found in (DNA_Keycards\Loot\Weapons\KeyCard_Weapons_Config.json)
 
+You can use "random" as and magazine, ammo, or attachment.
+
 Again, names should be pretty self explanatory. Just set tier and whether it's a sidearm or main.
 
         {
