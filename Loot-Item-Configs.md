@@ -108,7 +108,7 @@ Should be pretty self explanatory, just add multiples as shown, and set them to 
 
 Following options found in (DNA_Keycards\Loot\Weapons\KeyCard_Weapons_Config.json)
 
-You can use "random" as and magazine, ammo, or attachment.
+You can use "random" as and magazine, ammo, or any attachment. The mod will will search and find matches and spawn one at random if available. It will ignore it if no such item exists.
 
 Again, names should be pretty self explanatory. Just set tier and whether it's a sidearm or main.
 
