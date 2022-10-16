@@ -5,9 +5,9 @@ Most options are found in the ResetTimer_Config.json. I am only going in detail 
 {
     "dna_UseResetTimer": 1,  //This is a bool (0 false, 1 true) to turn on the timer all together, If this off, it will not work at all. 
     "dna_TimeBetweenChecks": 1,  //This is how often the timer checks for items to reset.
-    "dna_Min_Distance_Between_Nearest_Player": 1.0, //This is distance in meters to determine how far away players need to be in order for reset to take place.
-    "dna_ResetCrates": 1, //This is a bool to turn on resets for crates - this type of option is repeated multiple times
-    "dna_TimeUntilYellowCrateResets": 1, //This is the minimum time required to pass after opening a crate - this type of option is repeated multiple times
+    "dna_Min_Distance_Between_Nearest_Player": 1.0, //This is distance in meters to determine how far away players need to be in order to reset
+    "dna_ResetCrates": 1, //This is a bool to turn on resets for crates - this type of option is repeated
+    "dna_TimeUntilYellowCrateResets": 1, //This is the minimum time required to pass after opening a crate - this type of option is repeated
     "dna_TimeUntilGreenCrateResets": 1,
     "dna_TimeUntilBlueCrateResets": 1,
     "dna_TimeUntilPurpleCrateResets": 1,
