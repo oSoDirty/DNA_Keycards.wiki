@@ -11,12 +11,14 @@ This requires you to define positions and orientations, and to tell it how many 
 Using crates, and yellow tier as examples. Strongrooms annd other tiers are done the same.
 
 To turn on random spawns:
+
         {
             "dna_Option": "(0) Use DNA To Spawn Crates (0 = off, 1 = random, 2 = static) If off, you will need to place the crates yourself",
             "dna_Setting": 1
         },
 
 Then tell it how many:
+
         {
             "dna_Option": "(2) Yellow Crates Spawn Count",  //some text removed for fitment
             "dna_Setting": 7
@@ -127,6 +129,7 @@ Be sure to have as many as or preferably many more locations than number of spaw
 
 **Static Placement**
 To turn on static spawns:
+
         {
             "dna_Option": "(0) Use DNA To Spawn Crates (0 = off, 1 = random, 2 = static) If off, you will need to place the crates yourself",
             "dna_Setting": 2
@@ -144,6 +147,7 @@ Though the system has a filter for non locations:
     ],
 
 It's best to remove them while leaving the main body like so:
+
     "m_DNAYellow_Crate_Locations": [
     ],
 
