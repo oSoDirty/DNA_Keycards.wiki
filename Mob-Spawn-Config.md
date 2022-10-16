@@ -1,3 +1,5 @@
+Mob Spawns only available on Strongrooms.
+
 Following options found in (DNA_Keycards/System/Mobs/KeyCard_Mob_System_Config.json)
 
         {
@@ -40,5 +42,20 @@ These are reserved for additional types of mods you want to consider a boss
             "dna_MobType": ""
         }
 
-Following spawn count options found in ()
+Following spawn count options found in (DNA_Keycards/System/Main/KeyCard_Main_System_Config.json)
+
+**Pretty self explanatory settings**
+These are repeated for each tier.
+
+        {
+            "dna_Option": "(23) Yellow Strongrooms spawn this many wolves when opened - (0 = off - 5 =  max)",
+            "dna_Setting": 0
+        },
+        {
+            "dna_Option": "(24) Yellow Strongrooms spawn this many bears when opened - (0 = off - 3 =  max)",
+            "dna_Setting": 0
+        },
+        {
+            "dna_Option": "(25) Yellow Strongrooms spawn this many infected when opened - (0 = off - 20 =  max)",
+
 
