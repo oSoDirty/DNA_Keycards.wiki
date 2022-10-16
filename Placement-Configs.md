@@ -192,4 +192,6 @@ Options found at (DNA_Keycards/System/Other/SmolCrates_Config.json)
 must also set `"dna_SpawnSmolCrates":` to 1 or true to activate spawns.
 Just repeat as many placements as needed and just set which ever tier you'd like and it will spawn them.
 
+**ALL OTHER ASSETS MUST BE PLACED WITH A MAP EDITOR OF YOUR CHOICE**
+
 **Another note:** When using VPP to place objects, you need to check the box that says "filter by scope" or you will not find what you're looking for.
