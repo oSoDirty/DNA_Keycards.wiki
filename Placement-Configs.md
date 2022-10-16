@@ -7,7 +7,8 @@ You have the options of:
 **Completely ignoring the config and using whatever you would usually use to make map edits.**
 Just be warned that some of these methods have persistence checks and falsely flag some of our stuff as persistence, so this check will need to be disabled.
 
-**Random Placement**
+**Random Placement:**
+
 This requires you to define positions and orientations, and to tell it how many spawns to choose.
 
 Using crates, and yellow tier as examples. Strongrooms annd other tiers are done the same.
@@ -129,7 +130,8 @@ Then provide location info:
 
 Be sure to have as many as or preferably many more locations than number of spawns chosen.
 
-**Static Placement**
+**Static Placement:**
+
 To turn on static spawns:
 
         {
