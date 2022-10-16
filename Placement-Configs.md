@@ -4,7 +4,8 @@ Options found at (DNA_Keycards/System/Main/KeyCard_Main_System_Config.json)
 
 You have the options of:
 
-**Completely ignoring the config and using whatever you would usually use to make map edits.**
+**Completely ignoring the config and using whatever you would usually use to make map edits:**
+
 Just be warned that some of these methods have persistence checks and falsely flag some of our stuff as persistence, so this check will need to be disabled.
 
 **Random Placement:**
