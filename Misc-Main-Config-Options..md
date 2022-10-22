@@ -21,7 +21,7 @@ Additional options that are found in (DNA_Keycards\System\Main\KeyCard_Main_Syst
 
 **Additional Alarm and notification settings in: "DNA_Keycards\System\Other\DoorAlarmAndNotifications_Config.json"**
 
-**ALL BOOL SETTINGS ARE (0 = OFF) & (1 = ON)**
+**ALL ALARM SETTINGS ARE (0 = OFF) & (1 = ON)**
 
 **NOTIFICATION RANGE BETWEEN 10 & 2000 METERS HIGER THAN 2000 SHOWS FULL MAP, LESS THAN 10 IS DISABLED**
 
