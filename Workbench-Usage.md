@@ -4,7 +4,9 @@ To start, you need to craft the workbench kit. To do so, you need 4 sticks, and 
 
 To place the kit, you must first obtain a soldering kit, and a helping hands kit and place them in the kit's inventory.
 
-Once the holo is placed, you need to insert a metal wire, 16 bolts, 5 metal sheets, 13 planks, laptop, and a card reader. From there you can use a hammer to assemble the table.
+Once the holo is placed, you need to insert a metal wire, 16 bolts, 5 metal sheets, 13 planks, laptop, and a card reader. From there you can use a hammer to assemble the table. 
+
+You can dismantle the table, built or in holo form, with a hatchet. The "_Perm" bench cannot be dismantled.
 
 Owners can also use the static version (DNA_Workbench_Perm) to place them in remote locations to add some excitement to the process.
 
