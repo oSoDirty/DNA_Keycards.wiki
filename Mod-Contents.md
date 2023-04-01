@@ -4,13 +4,13 @@ These rooms have a large vault door inside that requires a keycard of it's tier 
 **Keycard Crates**
 These crates (DNA_Crate_*tier) require a keycard of their tier to open. No loot or inventory is present until card is used. Once used, the crate will slowly open, spawning and revealing it's contents.
 
-**Wooden Crates** This rates (DNA_WoodCrate_*tier) require a basic key to open. These share the loot config with Keycard crates, but have to be spawned manually. An optional spawn config will be added in a future update.
+**Wooden Crates** This rates (DNA_WoodCrate_*tier) require a basic key to open. These share the loot and timer configs with Keycard crates, but have to be spawned manually. An optional spawn config will be added in a future update.
 
 **Smol Crates**
 These crates (DNA_Crate_Smol_*tier) are much smaller physically and do not require a keycard to be opened. Not loot or inventory is present until opened.
 
 **Smol Wooden Crates**
-These crates (DNA_WoodCrate_Smol_*tier) are much smaller physically and do not require a keyc to be opened. Not loot or inventory is present until opened. These share the loot config with smol crates, but have to be spawned manually. An optional spawn config will be added in a future update.
+These crates (DNA_WoodCrate_Smol_*tier) are much smaller physically and do not require a keyc to be opened. Not loot or inventory is present until opened. These share the loot and timer configs with smol crates, but have to be spawned manually. An optional spawn config will be added in a future update.
 
 **Steel Lockouts** These are basic doors more fit to the DayZ scenery that can be used to block entry to an area of your choice. These doors require a basic key to enter. Non keyed variants will be added in a future update.
 
