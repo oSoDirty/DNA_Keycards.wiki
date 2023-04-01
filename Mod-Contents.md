@@ -9,6 +9,9 @@ These crates (DNA_Crate_*tier) require a keycard of their tier to open. No loot 
 **Smol Crates**
 These crates (DNA_Crate_Smol_*tier) are much smaller physically and do not require a keycard to be opened. Not loot or inventory is present until opened.
 
+**Smol Wooden Crates**
+These crates (DNA_WoodCrate_Smol_*tier) are much smaller physically and do not require a keyc to be opened. Not loot or inventory is present until opened. These share the loot config with smol crates, but have to be spawned manually. An optional spawn config will be added in a future update.
+
 **Steel Lockouts** These are basic doors more fit to the DayZ scenery that can be used to block entry to an area of your choice. These doors require a basic key to enter. Non keyed variants will be added in a future update.
 
 **Lockouts**
@@ -21,8 +24,11 @@ These doors are meant to only allow one direction of travel. The door does not o
 These doors are a form of fast travel. There are an **A** and **B** variant of each tier. These doors do not open, they teleport you to the other door. Once unlocked, the paired door will also unlocked. Like others, some do, and some do not require keycards. 
 **YOU MUST PLACE ONLY 1 SET (A+B) OF EACH TIER!!!! - THIS GOES FOR KEYED AND NON KEYED - AND YES THEY CAN BE USED TOGETHER, AND WILL NOT INTERFERE**
 
-**Keycards + Keys**
-If you need an explanation, I have bad news about your brain.
+**Keycards**
+Keycards with the exception of orange are multi use - configurable in main system config. You need to spawn the inactive variants or cards in order to get correct usage. Orange card is single use only, and does not have an inactive variant.
+
+**Keys**
+Keys are all single use and remain in the crate or door it was used on.
 
 **Workbench Kit**
 Used to place hologram for workbench assembly. Requires soldering kit and helping hands kit to use.
