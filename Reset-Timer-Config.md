@@ -1,4 +1,5 @@
 Options found at (DNA_Keycards/System/Other/ResetTimer_Config.json & DNA_Keycards/System/Other/SmolCrates_Config.json)
+**NOTE** Wood Crates and Keycard Crates share timer settings, Smol Wood Crates and Smol Crates also share timer settings.
 
 Most options are found in the ResetTimer_Config.json. I am only going to explain a few of these, as most are just repeated for a different types/tiers. All time is in whole minutes. Distance is in meters.
 
