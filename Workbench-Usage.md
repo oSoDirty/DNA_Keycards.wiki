@@ -10,7 +10,7 @@ You can dismantle the table, built or in holo form, with a hatchet. The "_Perm" 
 
 Owners can also use the static version (DNA_Workbench_Perm) to place them in remote locations to add some excitement to the process.
 
-To use the bench, you need at very least a 40v batter installed in the batter bay on the top left of the table.
+To use the bench, you need at very least a 40v batter installed in the battery bay on the top left of the table.
 
 To remove a chip from a bad car, place card in helping hands by looking at them with the card in hand. Now look over at the soldering iron to get the option to remove chip.
 
