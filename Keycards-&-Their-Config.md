@@ -1,4 +1,4 @@
-Q: Why is my usage at 0 no matter what?
+Q: Why is my usage at 0 or 10 no matter what?
 A: Because you need to spawn the inactive variant of the card. 
 
 Activation is where they get their usage assigned. You are only required to hold the card in your hand to activate, no tools are required.
